@@ -2,7 +2,7 @@
 
 Catálogo pessoal de filmes criado por Matheus Castro de Souza. As fichas reúnem sinopses autorais, avaliações e links para conferir onde assistir no Brasil.
 
-<a href="https://bit.ly/catalogo-semspoiler"><img src="sem-spoiler-botao.png" alt="Conhecer o Sem Spoiler" width="208" height="44"></a>
+<a href="https://sem-spoiler.projetos-matheusdesouza.workers.dev/"><img src="sem-spoiler-botao.png" alt="Conhecer o Sem Spoiler" width="208" height="44"></a>
 
 ## O que você pode explorar
 

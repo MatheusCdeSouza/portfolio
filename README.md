@@ -6,4 +6,4 @@
 
 - [Sem Spoiler](sem-spoiler/) — catálogo pessoal de filmes com sinopses autorais, notas do público e indicações da comunidade.
 
-  <a href="https://bit.ly/catalogo-semspoiler"><img src="sem-spoiler/sem-spoiler-botao.png" alt="Conhecer o Sem Spoiler" width="208" height="44"></a>
+  <a href="https://sem-spoiler.projetos-matheusdesouza.workers.dev/"><img src="sem-spoiler/sem-spoiler-botao.png" alt="Conhecer o Sem Spoiler" width="208" height="44"></a>
