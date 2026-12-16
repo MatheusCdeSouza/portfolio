@@ -4,6 +4,8 @@ Catálogo pessoal de filmes criado por Matheus Castro de Souza. As fichas reúne
 
 <a href="https://sem-spoiler.projetos-matheusdesouza.workers.dev/"><img src="sem-spoiler-botao.png" alt="Conhecer o Sem Spoiler" width="208" height="44"></a>
 
+[Abrir a apresentação do Sem Spoiler (PDF, edição 1.5)](apresentacao-sem-spoiler.pdf)
+
 ## O que você pode explorar
 
 - Encontre filmes pelo título ou pelos filtros de gênero e ano.
